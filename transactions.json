@@ -1,0 +1,5 @@
+[
+    {"customer": "Ram", "country": "India", "amount": 500},
+    {"customer": "Sita", "country": "USA", "amount": 700},
+    {"customer": "Arjun", "country": "India", "amount": 300}
+]
