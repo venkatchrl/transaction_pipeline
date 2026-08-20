@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 users.csv
 errors.csv
+pipeline.log

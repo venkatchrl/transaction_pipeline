@@ -1,14 +1,32 @@
+import logging
+
+# logging.basicConfig(level = logging.INFO,
+#                     format = "%(asctime)s - %(levelname)s - %(message)s",
+#                     filename = "pipeline.log")
+
+
 #Validating Users
 
 def validate_users(user):
 
 	if user["id"]<=0:
-		return False, "id must be positive"
+		message = "id must be positive"
+		logging.warning(f"User validation failed, {message}")
+		return False, message
+
 	if not user["name"]:
-		return False, "name cannot be empty"
+		message = "name cannot be empty"
+		logging.warning(f"User validation failed, {message}")
+		return False, message
+
 	if not user["email"]:
-		return False, "email cannot be empty"	
+		message = "email cannot be empty"
+		logging.warning(f"User validation failed, {message}")
+		return False, message	
+
 	if '@' not in user["email"]:
-		return False, "invalid email format"
+		message = "Invalid email format"
+		logging.warning(f"User validation failed, {message}")
+		return False, message
 
 	return True,None
