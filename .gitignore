@@ -4,3 +4,4 @@ __pycache__/
 users.csv
 errors.csv
 pipeline.log
+.env
